@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Protocolo Metabólico 3x3 | Reprograme seu Metabolismo</title>
+
+    <!-- Base para GitHub Pages (ajuste se o repositório tiver outro nome) -->
+    <base href="/meutoken/">
+
+    <!-- Definição do tailwind.config ANTES do CDN (importante) -->
+    <script>
+        tailwind = window.tailwind || {};
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'emerald-deep': '#022c22',
+                        'emerald-soft': '#064e3b',
+                        'moss-soft': '#4d7c0f',
+                        'orange-vibrant': '#ff6b00',
+                        'gold-premium': '#D4AF37',
+                        'champagne': '#F7E7CE',
+                        'anthracite': '#2d2d2d'
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'sans-serif'],
+                        'heading': ['Montserrat', 'sans-serif']
+                    },
+                    animation: {
+                        'glow': 'glow 2s ease-in-out infinite',
+                        'float': 'float 3s ease-in-out infinite'
+                    },
+                    keyframes: {
+                        glow: {
+                            '0%, 100%': { boxShadow: '0 0 5px #ff6b00, 0 0 20px #ff6b00' },
+                            '50%': { boxShadow: '0 0 20px #ff6b00, 0 0 40px #ff6b00' }
+                        },
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' }
+                        }
+                    }
+                }
+            }
+        };
+    </script>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <!-- Google Fonts: Inter & Montserrat -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+
+    <style type="text/css">
+        .hero-pattern {
+            background-image: url("https://www.transparenttextures.com/patterns/leaf.png");
+            background-repeat: repeat;
+        }
+        .cta-button {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .cta-button:hover {
+            transform: scale(1.05);
+        }
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.32s ease-out, padding 0.28s ease;
+            padding-top: 0;
+            padding-bottom: 0;
+        }
+        .faq-item.active .faq-answer {
+            max-height: 400px; /* suficiente para o conteúdo */
+            padding-top: 0.75rem;
+            padding-bottom: 0.75rem;
+        }
+        .faq-item .faq-icon {
+            transition: transform 0.25s ease;
+        }
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+
+        /* Ajuste visual do botão laranja glow similar ao preview */
+        .btn-orange-custom {
+            background: #ff6b00;
+            color: #fff;
+            padding: 1.25rem 2.25rem;
+            border-radius: 9999px;
+            box-shadow: 0 10px 30px rgba(255,107,0,0.28);
+            font-weight: 700;
+            display: inline-block;
+        }
+
+        /* Fallback mobile tweaks */
+        @media (max-width: 640px) {
+            .hero h1 { font-size: 1.6rem; }
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900 overflow-x-hidden">
+
+    <!-- 🔥 SEÇÃO 1: HERO (A GRANDE PROMESSA) -->
+    <section class="relative min-h-screen flex items-center justify-center py-20 px-4 bg-gradient-to-br from-emerald-deep via-emerald-soft to-moss-soft overflow-hidden">
+        <div class="absolute inset-0 hero-pattern opacity-10"></div>
+        <div class="container mx-auto max-w-5xl relative z-10 text-center">
+            <h1 class="font-heading text-4xl md:text-6xl font-extrabold text-white leading-tight mb-6">
+                REPROGRAME SEU <span class="text-orange-vibrant">METABOLISMO</span> E ATIVE A QUEIMA TÉRMICA COM APENAS 3 REFEIÇÕES POR DIA.
+            </h1>
+            <p class="text-lg md:text-2xl text-emerald-50 mb-10 max-w-3xl mx-auto leading-relaxed opacity-90">
+                Diga adeus ao efeito sanfona e à ansiedade alimentar através da modulação hormonal, sem dietas restritivas e sem passar fome.
+            </p>
+
+            <a href="#precos" class="cta-button btn-orange-custom animate-glow mb-4">
+                SIM! QUERO REPROGRAMAR MEU METABOLISMO AGORA
+            </a>
+
+            <div class="flex items-center justify-center space-x-4 text-white text-sm opacity-80 mt-4">
+                <span><i class="fas fa-shield-alt mr-2"></i>Compra 100% Segura</span>
+                <span class="hidden sm:inline">•</span>
+                <span><i class="fas fa-bolt mr-2"></i>Acesso Imediato</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 😣 SEÇÃO 2: PROBLEMA / DORES -->
+    <section class="py-20 px-4 bg-gray-50 border-t border-gray-100">
+        <div class="container mx-auto max-w-6xl">
+            <h2 class="font-heading text-2xl md:text-4xl text-center font-bold text-emerald-deep mb-16 px-4">
+                O SEU CORPO NÃO É SEU INIMIGO. ELE SÓ ESTÁ COM O <span class="text-red-600">"INTERRUPTOR"</span> ERRADO ATIVADO.
+            </h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 bg-gray-100 rounded-full flex items-center justify-center mb-6 text-gray-500">
+                        <i class="fas fa-undo-alt text-2xl"></i>
+                    </div>
+                    <p class="text-lg font-medium text-gray-700">O ciclo vicioso do efeito sanfona que destrói sua autoestima.</p>
+                </div>
+                <!-- Card 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 bg-gray-100 rounded-full flex items-center justify-center mb-6 text-gray-500">
+                        <i class="fas fa-weight text-2xl"></i>
+                    </div>
+                    <p class="text-lg font-medium text-gray-700">A frustração de comer pouco e, ainda assim, ver o ponteiro da balança subir.</p>
+                </div>
+                <!-- Card 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-lg transition-shadow">
+                    <div class="w-16 h-16 bg-gray-100 rounded-full flex items-center justify-center mb-6 text-gray-500">
+                        <i class="fas fa-brain text-2xl"></i>
+                    </div>
+                    <p class="text-lg font-medium text-gray-700">A exaustão mental de tentar dietas complexas que não cabem na sua rotina.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🌱 SEÇÃO 3: APRESENTAÇÃO DA SOLUÇÃO -->
+    <section class="py-24 px-4 bg-white overflow-hidden">
+        <div class="container mx-auto max-w-6xl">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-1/2">
+                    <h2 class="font-heading text-3xl md:text-4xl font-extrabold text-emerald-deep mb-8 leading-tight">
+                        A CIÊNCIA POR TRÁS DO <br class="hidden md:block"> PROTOCOLO METABÓLICO 3X3
+                    </h2>
+                    <p class="text-xl text-gray-600 mb-8 leading-relaxed italic border-l-4 border-emerald-soft pl-6">
+                        "Diferente de tudo o que você já viu, o Protocolo 3x3 foca na <strong>Eficiência Mitocondrial</strong>. Não é sobre calorias, é sobre sinalização hormonal. Você aprenderá a organizar 3 janelas nutricionais de alta densidade que ensinam seu corpo a queimar gordura estocada como fonte primária de energia."
+                    </p>
+                    <a href="#precos" class="text-emerald-deep font-bold hover:underline flex items-center">
+                        Descubra como funciona na prática <i class="fas fa-arrow-right ml-2"></i>
+                    </a>
+                </div>
+                <div class="lg:w-1/2 relative">
+                    <div class="animate-float">
+                        <!-- Placeholder para Mockup Profissional 3D -->
+                        <img src="https://picsum.photos/800/600?random=1" alt="Mockup Protocolo 3x3" class="rounded-3xl shadow-2xl border-8 border-white">
+                        <div class="absolute -bottom-6 -right-6 bg-emerald-soft text-white p-6 rounded-2xl shadow-xl hidden md:block">
+                            <p class="text-sm font-bold">100% Digital</p>
+                            <p class="text-xs opacity-80">Acesso via Mobile & PC</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ✨ SEÇÃO 4: BENEFÍCIOS (O QUE VOCÊ VAI CONQUISTAR) -->
+    <section class="py-24 px-4 bg-emerald-soft/10">
+        <div class="container mx-auto max-w-5xl">
+            <h2 class="font-heading text-3xl text-center font-bold text-emerald-deep mb-16">O QUE VOCÊ VAI CONQUISTAR</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <!-- Liberdade Alimentar -->
+                <div class="flex items-start space-x-6">
+                    <div class="flex-shrink-0 w-12 h-12 bg-white rounded-xl shadow-md flex items-center justify-center text-gold-premium">
+                        <i class="fas fa-utensils text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-xl text-emerald-deep mb-2">Liberdade Alimentar</h3>
+                        <p class="text-gray-600">Volte a ter prazer ao comer, sem o peso da culpa ou o medo das calorias.</p>
+                    </div>
+                </div>
+                <!-- Poder Metabólico -->
+                <div class="flex items-start space-x-6">
+                    <div class="flex-shrink-0 w-12 h-12 bg-white rounded-xl shadow-md flex items-center justify-center text-gold-premium">
+                        <i class="fas fa-bolt text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-xl text-emerald-deep mb-2">Poder Metabólico</h3>
+                        <p class="text-gray-600">Acorde com mais energia e disposição real para encarar o seu dia.</p>
+                    </div>
+                </div>
+                <!-- Economia de Tempo -->
+                <div class="flex items-start space-x-6">
+                    <div class="flex-shrink-0 w-12 h-12 bg-white rounded-xl shadow-md flex items-center justify-center text-gold-premium">
+                        <i class="fas fa-clock text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-xl text-emerald-deep mb-2">Economia de Tempo</h3>
+                        <p class="text-gray-600">Refeições práticas e estratégicas desenhadas para a mulher moderna e ocupada.</p>
+                    </div>
+                </div>
+                <!-- Resultado Duradouro -->
+                <div class="flex items-start space-x-6">
+                    <div class="flex-shrink-0 w-12 h-12 bg-white rounded-xl shadow-md flex items-center justify-center text-gold-premium">
+                        <i class="fas fa-calendar-check text-xl"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-bold text-xl text-emerald-deep mb-2">Resultado Duradouro</h3>
+                        <p class="text-gray-600">Um método sustentável que não é apenas uma dieta, mas um novo estilo de vida.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 💚 SEÇÃO 5: OFERTA A — PLANO BÁSICO -->
+    <section id="precos" class="py-20 px-4 bg-white">
+        <div class="container mx-auto max-w-lg">
+            <div class="border-2 border-emerald-soft rounded-3xl p-10 text-center shadow-xl">
+                <h3 class="font-heading text-lg font-bold text-emerald-soft tracking-widest uppercase mb-4">OPÇÃO 01: ACESSO IMEDIATO</h3>
+                <h2 class="text-3xl font-bold text-emerald-deep mb-6">PROTOCOLO 3X3 BÁSICO</h2>
+
+                <div class="mb-8">
+                    <p class="text-red-500 line-through text-lg">De R$ 97</p>
+                    <p class="text-5xl font-extrabold text-emerald-900 mt-2">Por apenas R$ 10</p>
+                    <p class="text-gray-500 text-sm mt-2">Investimento único • Sem mensalidades</p>
+                </div>
+
+                <a href="#" class="cta-button block bg-orange-vibrant text-white font-bold text-xl py-5 rounded-xl mb-6 shadow-lg">
+                    QUERO O PROTOCOLO BÁSICO
+                </a>
+
+                <p class="text-xs text-gray-400">Entrega imediata via e-mail pós aprovação</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🎁 SEÇÃO 6: OFERTA B — PLANO COM BÔNUS (O UPGRADE) -->
+    <section class="py-24 px-4 bg-gradient-to-br from-gold-premium via-champagne to-gold-premium">
+        <div class="container mx-auto max-w-2xl">
+            <div class="bg-white/95 backdrop-blur-sm rounded-3xl p-12 shadow-2xl border-4 border-gold-premium/30 relative overflow-hidden">
+                <div class="absolute top-0 right-0 bg-gold-premium text-white py-2 px-10 transform rotate-45 translate-x-10 translate-y-4 font-bold shadow-md">
+                    POPULAR
+                </div>
+
+                <h2 class="font-heading text-center text-3xl font-extrabold text-emerald-deep mb-10">
+                    👑 UPGRADE: O PLANO DE ACELERAÇÃO COMPLETA
+                </h2>
+
+                <ul class="space-y-4 mb-10">
+                    <li class="flex items-center text-emerald-900 font-medium">
+                        <i class="fas fa-check-circle text-green-600 mr-3 text-xl"></i> Protocolo 3x3 Completo
+                    </li>
+                    <li class="flex items-center text-emerald-900 font-medium">
+                        <i class="fas fa-check-circle text-green-600 mr-3 text-xl"></i> Checklist de Implementação
+                    </li>
+                    <li class="flex items-center text-emerald-900 font-medium">
+                        <i class="fas fa-check-circle text-green-600 mr-3 text-xl"></i> Diário de Evolução Metabólica
+                    </li>
+                    <li class="flex items-center text-emerald-900 font-medium">
+                        <i class="fas fa-check-circle text-green-600 mr-3 text-xl"></i> Lista de Compras Inteligente
+                    </li>
+                    <li class="flex items-center text-emerald-900 font-medium">
+                        <i class="fas fa-check-circle text-green-600 mr-3 text-xl"></i> Guia Exclusivo: Como Comer Fora
+                    </li>
+                    <li class="flex items-center text-emerald-900 font-medium">
+                        <i class="fas fa-check-circle text-green-600 mr-3 text-xl"></i> Desafio de 30 Dias (Acompanhamento)
+                    </li>
+                    <li class="flex items-center text-emerald-900 font-medium">
+                        <i class="fas fa-check-circle text-green-600 mr-3 text-xl"></i> Plano Detox de Emergência
+                    </li>
+                    <li class="flex items-center text-emerald-900 font-bold text-emerald-deep">
+                        <i class="fas fa-star text-gold-premium mr-3 text-xl"></i> +395 RECEITAS METABÓLICAS
+                    </li>
+                </ul>
+
+                <div class="text-center mb-10">
+                    <p class="text-gray-500 line-through">Valor Total: R$ 497</p>
+                    <p class="text-4xl font-extrabold text-emerald-900">Apenas + R$ 27</p>
+                    <p class="text-sm font-semibold text-emerald-700">(Investimento Único)</p>
+                </div>
+
+                <a href="#" class="cta-button block bg-emerald-deep text-white border-2 border-gold-premium font-bold text-xl py-6 rounded-xl text-center shadow-xl">
+                    QUERO O PLANO COMPLETO + BÔNUS EXCLUSIVOS
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🛡️ SEÇÃO 7: GARANTIA -->
+    <section class="py-20 px-4 bg-white">
+        <div class="container mx-auto max-w-4xl border border-gray-100 rounded-3xl p-10 md:p-16 flex flex-col md:flex-row items-center gap-12 shadow-sm">
+            <div class="w-48 flex-shrink-0">
+                <img src="https://cdn-icons-png.flaticon.com/512/3699/3699516.png" alt="Selo de Garantia" class="w-full">
+            </div>
+            <div class="text-center md:text-left">
+                <h2 class="font-heading text-2xl font-bold text-emerald-deep mb-4">RISCO ZERO PARA VOCÊ</h2>
+                <p class="text-lg text-gray-600 leading-relaxed">
+                    Sua satisfação é nossa prioridade técnica. Se em 7 dias você não sentir uma mudança na sua disposição ou não se adaptar ao método, devolvemos 100% do valor. Basta um e-mail. Risco zero para você experimentar a mudança.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 👩‍⚕️ SEÇÃO 8: SOBRE A AUTORA -->
+    <section class="py-24 px-4 bg-anthracite text-white">
+        <div class="container mx-auto max-w-6xl">
+            <div class="flex flex-col lg:flex-row items-center gap-16">
+                <div class="lg:w-1/3">
+                    <img src="https://picsum.photos/600/800?random=2" alt="Nutri Ana Luiza Ramos" class="rounded-3xl border-4 border-emerald-soft shadow-2xl grayscale hover:grayscale-0 transition duration-500">
+                </div>
+                <div class="lg:w-2/3">
+                    <h2 class="font-heading text-3xl font-extrabold mb-2">NUTRI ANA LUIZA RAMOS</h2>
+                    <p class="text-emerald-400 font-bold mb-8">Especialista em Metabolismo Feminino | CRN 12345/X</p>
+                    <div class="space-y-6 text-gray-300 text-lg leading-relaxed">
+                        <p>Dediquei os últimos 10 anos ao estudo profundo da sinalização hormonal e como o corpo feminino processa nutrientes em diferentes janelas do dia.</p>
+                        <p>O Protocolo Metabólico 3x3 nasceu da necessidade de minhas pacientes por um método que não exigisse horas na cozinha ou o sacrifício de sua vida social.</p>
+                        <p>Minha missão é devolver a você o controle do seu corpo, utilizando a ciência nutricional como sua maior aliada, não como sua carrasca.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ❓ SEÇÃO 9: FAQ — PERGUNTAS FREQUENTES -->
+    <section class="py-24 px-4 bg-white">
+        <div class="container mx-auto max-w-3xl">
+            <h2 class="font-heading text-3xl text-center font-bold text-emerald-deep mb-16">DÚVIDAS FREQUENTES</h2>
+
+            <div class="space-y-4">
+                <!-- FAQ 1 -->
+                <div class="faq-item border border-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="toggleFaq(this)">
+                    <div class="p-6 bg-gray-50 flex justify-between items-center">
+                        <h4 class="font-bold text-emerald-deep">O método é seguro para quem tem rotina intensa?</h4>
+                        <i class="fas fa-chevron-down faq-icon transition-transform text-emerald-soft"></i>
+                    </div>
+                    <div class="faq-answer px-6 bg-white">
+                        <div class="py-4 text-gray-600">
+                            Absolutamente. O Protocolo 3x3 foi desenhado especificamente para mulheres modernas que não têm tempo a perder. As refeições são estratégicas e fáceis de implementar.
+                        </div>
+                    </div>
+                </div>
+                <!-- FAQ 2 -->
+                <div class="faq-item border border-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="toggleFaq(this)">
+                    <div class="p-6 bg-gray-50 flex justify-between items-center">
+                        <h4 class="font-bold text-emerald-deep">Preciso tomar suplementos caros?</h4>
+                        <i class="fas fa-chevron-down faq-icon transition-transform text-emerald-soft"></i>
+                    </div>
+                    <div class="faq-answer px-6 bg-white">
+                        <div class="py-4 text-gray-600">
+                            Não. O foco é comida de verdade e densidade nutricional. O método foca na sinalização hormonal via alimentação sólida.
+                        </div>
+                    </div>
+                </div>
+                <!-- FAQ 3 -->
+                <div class="faq-item border border-gray-200 rounded-xl overflow-hidden cursor-pointer" onclick="toggleFaq(this)">
+                    <div class="p-6 bg-gray-50 flex justify-between items-center">
+                        <h4 class="font-bold text-emerald-deep">Como recebo o acesso?</h4>
+                        <i class="fas fa-chevron-down faq-icon transition-transform text-emerald-soft"></i>
+                    </div>
+                    <div class="faq-answer px-6 bg-white">
+                        <div class="py-4 text-gray-600">
+                            Imediatamente após a confirmação do pagamento, você receberá um e-mail com todos os links de acesso ao material digital.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 🔒 SEÇÃO 10: FOOTER -->
+    <footer class="py-12 px-4 bg-anthracite border-t border-gray-700 text-center">
+        <div class="container mx-auto max-w-4xl">
+            <div class="flex justify-center space-x-6 mb-8 text-gray-400 text-sm">
+                <a href="#" class="hover:text-white transition">Termos de Uso</a>
+                <a href="#" class="hover:text-white transition">Políticas de Privacidade</a>
+            </div>
+
+            <p class="text-gray-500 text-xs mb-6 max-w-2xl mx-auto italic">
+                Disclaimer: Resultados podem variar de pessoa para pessoa. Este produto não substitui o aconselhamento médico. Sempre consulte um profissional de saúde antes de iniciar mudanças drásticas em sua alimentação.
+            </p>
+
+            <p class="text-gray-600 text-[10px] uppercase tracking-widest">
+                &copy; 2024 Protocolo Metabólico 3x3 - Todos os direitos reservados.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // toggleFaq: abre/fecha item FAQ (mantive a sua lógica)
+        function toggleFaq(element) {
+            const isActive = element.classList.contains('active');
+
+            // Fecha todos
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('active');
+            });
+
+            // Abre o selecionado se não estava ativo
+            if (!isActive) {
+                element.classList.add('active');
+            }
+        }
+
+        // Correção automática de caminhos relativos iniciados por "/" (opcional)
+        // Converte '/assets/...' para './assets/...' para evitar apontar para a raiz do domínio
+        (function fixLeadingSlashAssets() {
+            document.querySelectorAll('[src], [href]').forEach(el => {
+                ['src','href'].forEach(attr => {
+                    if (el.hasAttribute(attr)) {
+                        const val = el.getAttribute(attr);
+                        if (val && val.startsWith('/') && !val.startsWith('//')) {
+                            el.setAttribute(attr, '.' + val);
+                        }
+                    }
+                });
+            });
+        })();
+    </script>
+</body>
+</html>
